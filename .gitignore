@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# macOS
+.DS_Store
+
+# 扫描产物（含本机路径，不入库）
+examples/doubao_assets.json
+
+# 凭证
+.env
+credentials.json
+*.pem
